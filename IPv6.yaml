@@ -14,6 +14,7 @@ proxies:
   - {name: CloudSilk 4837, type: hysteria2, server: 37.123.193.151, port: 4942, password: 9263c76e, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: CloudSilk 9929, type: hysteria2, server: 185.148.14.129, port: 58117, password: affd2c81, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: Rabisu, type: hysteria2, server: 142.249.78.7, port: 10696, password: 367513f0, sni: www.bing.com, skip-cert-verify: true, udp: true}
+  - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 27841, password: d4b22fd3, sni: www.bing.com, skip-cert-verify: true, udp: true}
 
 # 订阅提供者
 proxy-providers:
@@ -130,9 +131,10 @@ proxy-groups:
     interval: 300
     proxies:
       - CloudSilk 9929
+      - ShanDun 9929
       - CloudSilk 4837
       - Rabisu
-    filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*Rabisu).*$"
+    filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*ShanDun 9929)|(?=.*Rabisu).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/US(1).png
 
   - name: 香港
