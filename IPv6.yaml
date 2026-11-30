@@ -14,7 +14,7 @@ proxies:
   - {name: CloudSilk 4837, type: hysteria2, server: 37.123.193.151, port: 4942, password: 9263c76e, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: CloudSilk 9929, type: hysteria2, server: 185.148.14.129, port: 58117, password: affd2c81, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: Rabisu, type: hysteria2, server: 142.249.78.7, port: 10696, password: 367513f0, sni: www.bing.com, skip-cert-verify: true, udp: true}
-  - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 27841, password: d4b22fd3, sni: www.bing.com, skip-cert-verify: true, udp: true}
+  - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 14193, password: b975cf41-b9e4-4173-a723-204203012939, sni: www.bing.com, skip-cert-verify: true, alpn: [h3], fingerprint: 8570F406E436C1EF992025D23C0E69ED2BC063B4E09D347ECDBC0DD5C22910F6, udp: true}
 
 # 订阅提供者
 proxy-providers:
