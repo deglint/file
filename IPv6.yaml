@@ -134,8 +134,8 @@ proxy-groups:
       - CloudSilk 9929
       - ShanDun 9929
       - CloudSilk 4837
-      - Rabisu
       - RackNerd
+      - Rabisu
     filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*ShanDun 9929)|(?=.*RackNerd)|(?=.*Rabisu).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/US(1).png
 
