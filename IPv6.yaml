@@ -146,8 +146,9 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 300
-    use: [1Cent]
-    filter: "^(?=.*香港)|(?=.*HK)|(?=.*HKG).*$"
+    proxies:
+      - LazyCatCloud
+    filter: "^(?=.*LazyCatCloud).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/Hongkong(2).png
     
 rules:
