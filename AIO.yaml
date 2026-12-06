@@ -18,15 +18,6 @@ proxies:
   - {name: RackNerd, type: hysteria2, server: 2607:9d00:2000:020a::3eec:bd85, port: 33327, password: defd1497, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: PanstarCloud, type: hysteria2, server: 2a12:6e40:eff3:0:e1e1:d072:fcbd:3ee3, port: 34890, password: 7db5d406, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: LazyCatCloud, type: vless, server: 216.236.60.76, port: 15223, uuid: 3a8fbf37-f7ed-4ba2-9093-c7479123b131, network: tcp, tls: true, udp: true, flow: xtls-rprx-vision, servername: addons.mozilla.org, client-fingerprint: chrome, reality-opts: {public-key: 78v-oij8zfF1WJOY50Uzx-JDpIUQ_IsJsut4uHe38g8, short-id: af79d34eebaee0cd}, skip-cert-verify: false}
-# 订阅提供者
-proxy-providers:
-  1Cent:
-    <<: *p
-    url: "https://yfjc.xyz/api/v1/client/subscribe?token=ea3ae631391c65733ce137e83b5eea10"
-    exclude-filter: "官网|剩余|流量|套餐|免费|订阅|直连|到期时间|GB|Expire Date|Traffic|ExpireDate|(0\\.\\d+)|日本|JP|JPN|优先|新加坡|SG|SGP|美国|US|USA"
-    filter: "^(?=.*HK|.*TW|.*SG|.*KR|.*US).*$"
-    override:
-      additional-prefix: "1Cent |"
       
 mixed-port: 7890
 ipv6: true
