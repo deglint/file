@@ -17,6 +17,7 @@ proxies:
   - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 6751, password: 40ab5adb, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: RackNerd, type: hysteria2, server: 2607:9d00:2000:020a::3eec:bd85, port: 33327, password: defd1497, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: PanstarCloud, type: hysteria2, server: 2a12:6e40:eff3:0:e1e1:d072:fcbd:3ee3, port: 34890, password: 7db5d406, sni: www.bing.com, skip-cert-verify: true, udp: true}
+  - {name: LazyCatCloud, type: vless, server: 2a12:6e40:eff3:0:e1e1:d072:fcbd:3ee3, port: 22586, uuid: 2012683c-4f17-4396-8df1-9bbdbce11091, network: tcp, tls: true, udp: true, flow: xtls-rprx-vision, servername: updates.cdn-apple.com, client-fingerprint: chrome, reality-opts: {public-key: im1cjW9o_eNHHTlZcz56fGOT5R1VQIVnkbhLYVh11Hc, short-id: "542f7c64"}, skip-cert-verify: false}
   
 # 订阅提供者
 proxy-providers:
