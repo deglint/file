@@ -147,7 +147,6 @@ proxy-groups:
     interval: 300
     proxies:
       - LazyCatCloud
-    filter: "^(?=.*LazyCatCloud).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/Hongkong(2).png
     
 rules:
