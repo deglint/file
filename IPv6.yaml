@@ -17,7 +17,7 @@ proxies:
   - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 6751, password: 40ab5adb, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: RackNerd, type: hysteria2, server: 2607:9d00:2000:020a::3eec:bd85, port: 33327, password: defd1497, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: PanstarCloud, type: hysteria2, server: 2a12:6e40:eff3:0:e1e1:d072:fcbd:3ee3, port: 34890, password: 7db5d406, sni: www.bing.com, skip-cert-verify: true, udp: true}
-  - {name: LazyCatCloud, type: hysteria2, server: 216.236.60.76, port: 40443, password: "KSYO90NPL9PtkREm5T9X+OOm", sni: bing.com, skip-cert-verify: true, udp: true}
+  - {name: LazyCatCloud, type: hysteria2, server: 216.236.60.76, port: 40443, password: KSYO90NPL9PtkREm5T9X+OOm, sni: bing.com, skip-cert-verify: true, udp: true}
 # 订阅提供者
 proxy-providers:
   1Cent:
