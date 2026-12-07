@@ -11,7 +11,7 @@ p: &p {type: http, interval: 86400, health-check: {enable: true, url: https://ww
 
 proxies:
   - {name: LAN, type: direct, udp: true, interface-name: br-lan}
-  - {name: CloudSilk 4837, type: vless, server: 37.123.193.151, port: 40447, uuid: e7defc68-be60-439f-acbc-1e02d64bbc17, network: tcp, tls: true, udp: true, flow: xtls-rprx-vision, servername: www.amazon.com, client-fingerprint: chrome, reality-opts: {public-key: TAIGnBSvJe5bR5tr1UdqehqXn-fXvI5HD7LCUrXLiyA, short-id: ""}, skip-cert-verify: false}
+  - {name: CloudSilk 4837, type: hysteria2, server: 185.148.14.129, port: 58117, password: affd2c81, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: CloudSilk 9929, type: hysteria2, server: 185.148.14.129, port: 58117, password: affd2c81, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: Rabisu, type: hysteria2, server: 142.249.78.7, port: 10696, password: 367513f0, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 6751, password: 40ab5adb, sni: www.bing.com, skip-cert-verify: true, udp: true}
