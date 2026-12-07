@@ -12,7 +12,7 @@ p: &p {type: http, interval: 86400, health-check: {enable: true, url: https://ww
 proxies:
   - {name: LAN, type: direct, udp: true, interface-name: br-lan}
   - {name: CloudSilk 4837, type: vless, server: 37.123.193.151, port: 43065, uuid: 78c52263-9da6-41b0-b303-b406bb9970e6, network: tcp, tls: true, udp: true, flow: xtls-rprx-vision, servername: www.cloudflare.com, client-fingerprint: chrome, reality-opts: {public-key: mwgNjSfi4kRpprlJXo5pbStohOrbuHaCbISVNdyMjVQ, short-id: ""}, skip-cert-verify: false}
-  - {name: CloudSilk 9929, type: hysteria2, server: 185.148.14.129, port: 58117, password: affd2c81, sni: www.bing.com, skip-cert-verify: true, udp: true}
+  - {name: CloudSilk 9929, type: vless, server: 185.148.14.129, port: 2301, uuid: 51075c91-5e12-4aea-92ec-b3715c15d820, network: tcp, tls: true, udp: true, flow: xtls-rprx-vision, servername: aws.amazon.com, client-fingerprint: chrome, reality-opts: {public-key: mWNeRZsANdOT69JHCMaoYT5kKR-GV85K-U_KJwLBn18, short-id: ""}, skip-cert-verify: false}
   - {name: Rabisu, type: hysteria2, server: 142.249.78.7, port: 10696, password: 367513f0, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: ShanDun 9929, type: hysteria2, server: 189.24.108.68, port: 6751, password: 40ab5adb, sni: www.bing.com, skip-cert-verify: true, udp: true}
   - {name: RackNerd, type: hysteria2, server: 2607:9d00:2000:020a::3eec:bd85, port: 33327, password: defd1497, sni: www.bing.com, skip-cert-verify: true, udp: true}
