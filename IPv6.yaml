@@ -123,29 +123,11 @@ proxy-groups:
     proxies:
       - PanstarCloud
       - CloudSilk 9929
-      - LazyCat-LA
       - ShanDun 9929
       - CloudSilk 4837
       - RackNerd
-      - Rabisu
     filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*LazyCat-LA)|(?=.*ShanDun 9929)|(?=.*RackNerd)|(?=.*Rabisu)|(?=.*PanstarCloud).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/US(1).png
-
-  - name: 香港
-    type: fallback
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    proxies:
-      - LazyCatCloud
-    icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/Hongkong(2).png
-
-  - name: 韩国
-    type: fallback
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    proxies:
-      - LazyCat-KR
-    icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/Korea(2).png
     
 rules:
   - DOMAIN-SUFFIX,bigmelook.com,Emby
