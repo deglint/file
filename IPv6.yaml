@@ -121,11 +121,11 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - PanstarCloud
       - CloudSilk 9929
-      - ShanDun 9929
-      - CloudSilk 4837
       - RackNerd
+      - ShanDun 9929
+      - PanstarCloud
+      - CloudSilk 4837
     filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*ShanDun 9929)|(?=.*RackNerd)|(?=.*PanstarCloud).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/US(1).png
     
