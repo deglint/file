@@ -126,7 +126,7 @@ proxy-groups:
       - ShanDun 9929
       - CloudSilk 4837
       - RackNerd
-    filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*LazyCat-LA)|(?=.*ShanDun 9929)|(?=.*RackNerd)|(?=.*Rabisu)|(?=.*PanstarCloud).*$"
+    filter: "^(?=.*CloudSilk 4837)|(?=.*CloudSilk 9929)|(?=.*ShanDun 9929)|(?=.*RackNerd)|(?=.*PanstarCloud).*$"
     icon: https://gh-proxy.com/https://github.com/JohnsonRan/icon/raw/main/icon/US(1).png
     
 rules:
